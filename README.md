@@ -9,7 +9,7 @@ Create a QR Code with a simple HTTP GET request. Since it's a GET request, it ca
 
 This QR code:
 
-![QR Code to tuukka.net](https://qr.tuukka.net/svg/https://tuukka.net)
+~~![QR Code to tuukka.net](https://qr.tuukka.net/svg/https://tuukka.net)~~
 
 is created like so:
 
